@@ -1,7 +1,7 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/pacman-hero-dark.svg">
-  <img alt="Aaryan Prakash: Applied AI | Computational Finance. An arcade maze built from the last year of contributions, one pellet per day and bigger on busier days, with the name in neon over it. A demo game plays: the chomper eats its way to a power pellet (one of the busiest days) and then eats the ghosts, which are the featured repositories. 32 contributions on 9 active days; best day 7; longest streak 3 days." src="./assets/pacman-hero-light.svg" width="100%">
+  <img alt="Aaryan Prakash: Applied AI | Computational Finance. An arcade maze built from the last year of contributions, one pellet per day and bigger on busier days, with the name in neon over it. A demo game plays: the chomper eats its way to a power pellet (one of the busiest days) and then eats the ghosts, which are the featured repositories. 37 contributions on 10 active days; best day 7; longest streak 3 days." src="./assets/pacman-hero-light.svg" width="100%">
 </picture>
 </p>
 
@@ -17,7 +17,7 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/pacman-score-dark.svg">
-  <img alt="Scoreboard. Meet the ghosts, one per featured project: AIHQ, TrendRadar, Monte-Carlo-Simulation-For-Stocks. High scores: 32 contributions, 9 active days, a 3-day streak, 7 on the best day (November 28), 0 stars, 1 followers, 1 year on GitHub. Bonus items, the languages: JavaScript 69%, Python 19%, CSS 10%, HTML 2%, NSIS 0%." src="./assets/pacman-score-light.svg" width="100%">
+  <img alt="Scoreboard. Meet the ghosts, one per featured project: AIHQ, TrendRadar, Monte-Carlo-Simulation-For-Stocks. High scores: 37 contributions, 10 active days, a 3-day streak, 7 on the best day (November 28), 0 stars, 1 followers, 1 year on GitHub. Bonus items, the languages: JavaScript 69%, Python 19%, CSS 10%, HTML 2%, NSIS 0%." src="./assets/pacman-score-light.svg" width="100%">
 </picture>
 </p>
 
