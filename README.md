@@ -1,11 +1,11 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/departures-board-dark.svg">
-  <img alt="Aaryan Prakash, Masters' Union: Applied AI | Computational Finance. A split-flap departures board that clatters into place, spelling the name and listing departures to AIHQ, TrendRadar, Monte-Carlo-Simulation-For-Stocks. Now boarding: Working on AI projects, machine learning, and quantitative modelling." src="./assets/departures-board-light.svg" width="100%">
+  <img alt="Aaryan Prakash: Applied AI | Computational Finance. A split-flap departures board that clatters into place, spelling the name and listing departures to AIHQ, TrendRadar, Monte-Carlo-Simulation-For-Stocks. Now boarding: Working on AI projects, machine learning, and quantitative modelling." src="./assets/departures-board-light.svg" width="100%">
 </picture>
 </p>
 
-<p align="center"><b>Aaryan Prakash</b> · Masters' Union<br>Applied AI | Computational Finance</p>
+<p align="center"><b>Aaryan Prakash</b><br>Applied AI | Computational Finance</p>
 <p align="center"><a href="mailto:aaryanprakash05@gmail.com"><img src="./assets/links/email.svg" alt="aaryanprakash05@gmail.com" height="28"></a> <a href="https://www.linkedin.com/in/aaryanprakash/"><img src="./assets/links/linkedin.svg" alt="LinkedIn" height="28"></a> <a href="https://leetcode.com/u/aaryan_prakash05/"><img src="./assets/links/leetcode.svg" alt="LeetCode" height="28"></a></p>
 
 **Itinerary.** I'm an undergraduate student exploring the intersection of Artificial Intelligence, quantitative finance, and software engineering. I enjoy working on problems that combine mathematical reasoning, data, and engineering to build practical systems. Currently exploring machine learning, financial modelling, and agentic AI.
@@ -17,7 +17,7 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/departures-timetable-dark.svg">
-  <img alt="Timetable: average contributions per weekday over the last year, busiest on Thursdays (0.3 a day). 37 contributions, 10 active days, longest streak 3 days, 0 stars, 1 followers, on GitHub since 2025." src="./assets/departures-timetable-light.svg" width="100%">
+  <img alt="Timetable: average contributions per weekday over the last year, busiest on Thursdays (0.3 a day). 44 contributions, 12 active days, longest streak 3 days, 0 stars, 1 followers, on GitHub since 2025." src="./assets/departures-timetable-light.svg" width="100%">
 </picture>
 </p>
 
@@ -44,6 +44,6 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/departures-final-dark.svg">
-  <img alt="Final call: Think. Build. Break. Repeat.." src="./assets/departures-final-light.svg" width="100%">
+  <img alt="Final call: Thanks for stopping by." src="./assets/departures-final-light.svg" width="100%">
 </picture>
 </p>
